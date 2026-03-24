@@ -1,0 +1,159 @@
+{
+  "id": "volcano-eruption",
+  "name": "Baking Soda Volcano",
+  "emoji": "🌋🧪",
+  "description": "Create a dramatic volcanic eruption using baking soda and vinegar — learn about acid-base reactions and CO₂ gas production!",
+  "category": "Acid-Base Chemistry",
+  "difficulty": "beginner",
+  "materials": [
+    {
+      "id": "volcano-model",
+      "name": "Volcano Model (Container)",
+      "emoji": "🌋",
+      "category": "other",
+      "properties": [
+        {"name": "Height", "value": 25, "unit": "cm"},
+        {"name": "Opening", "value": 5, "unit": "cm"},
+        {"name": "Volume", "value": 300, "unit": "mL"}
+      ]
+    },
+    {
+      "id": "baking-soda",
+      "name": "Baking Soda (NaHCO₃)",
+      "emoji": "🧂",
+      "category": "other",
+      "properties": [
+        {"name": "Amount", "value": 30, "unit": "g"},
+        {"name": "Molar Mass", "value": 84.01, "unit": "g/mol"},
+        {"name": "pH", "value": 8.3, "unit": ""}
+      ]
+    },
+    {
+      "id": "vinegar",
+      "name": "Vinegar (CH₃COOH)",
+      "emoji": "🫗",
+      "category": "other",
+      "properties": [
+        {"name": "Volume", "value": 100, "unit": "mL"},
+        {"name": "Concentration", "value": 5, "unit": "%"},
+        {"name": "pH", "value": 2.5, "unit": ""}
+      ]
+    },
+    {
+      "id": "dish-soap",
+      "name": "Dish Soap",
+      "emoji": "🧴",
+      "category": "other",
+      "properties": [
+        {"name": "Amount", "value": 5, "unit": "mL"}
+      ]
+    },
+    {
+      "id": "food-coloring",
+      "name": "Red Food Coloring",
+      "emoji": "🔴",
+      "category": "other",
+      "properties": [
+        {"name": "Drops", "value": 5, "unit": "drops"}
+      ]
+    },
+    {
+      "id": "warm-water",
+      "name": "Warm Water",
+      "emoji": "💧",
+      "category": "other",
+      "properties": [
+        {"name": "Volume", "value": 50, "unit": "mL"},
+        {"name": "Temperature", "value": 40, "unit": "°C"}
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "title": "Set Up the Volcano",
+      "instructions": ["Place the volcano model on a tray.", "Make sure it is stable and upright."],
+      "requiredMaterials": ["volcano-model"]
+    },
+    {
+      "id": 2,
+      "title": "Add Baking Soda & Water",
+      "instructions": ["Pour warm water into the crater.", "Add 2 tablespoons of baking soda.", "Stir gently to dissolve."],
+      "requiredMaterials": ["baking-soda", "warm-water"]
+    },
+    {
+      "id": 3,
+      "title": "Add Soap & Coloring",
+      "instructions": ["Add a squirt of dish soap.", "Add 5 drops of red food coloring."],
+      "requiredMaterials": ["dish-soap", "food-coloring"]
+    },
+    {
+      "id": 4,
+      "title": "Pour Vinegar — Eruption!",
+      "instructions": ["Quickly pour vinegar into the crater.", "Stand back and watch!"],
+      "requiredMaterials": ["vinegar"]
+    },
+    {
+      "id": 5,
+      "title": "Observe & Analyze",
+      "instructions": ["Observe the fizzing and foaming.", "The CO₂ gas drives the eruption."],
+      "requiredMaterials": []
+    }
+  ],
+  "reactions": [
+    {
+      "equation": "CH₃COOH(aq) → CH₃COO⁻(aq) + H⁺(aq)",
+      "description": "Acetic acid dissociates, releasing hydrogen ions.",
+      "type": "oxidation"
+    },
+    {
+      "equation": "NaHCO₃(aq) → Na⁺(aq) + HCO₃⁻(aq)",
+      "description": "Sodium bicarbonate dissolves in water, producing bicarbonate ions.",
+      "type": "reduction"
+    },
+    {
+      "equation": "CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂↑",
+      "description": "Overall: Acid reacts with base to produce salt, water, and carbon dioxide gas.",
+      "type": "overall"
+    }
+  ],
+  "rag_documents": [
+    {
+      "id": "rag-volcano-overview",
+      "title": "Baking Soda Volcano Overview",
+      "content": "The baking soda volcano demonstrates an acid-base reaction. Vinegar (acetic acid) reacts with baking soda (sodium bicarbonate) to produce CO₂ gas, water, and sodium acetate. The dish soap traps CO₂ in bubbles creating foamy lava.",
+      "tags": ["overview", "acid-base", "volcano", "eruption"]
+    },
+    {
+      "id": "rag-baking-soda",
+      "title": "Baking Soda Properties",
+      "content": "Sodium bicarbonate (NaHCO₃) is a white powder with molar mass 84.01 g/mol, pH ~8.3. It acts as the base in the volcano reaction, accepting protons from acetic acid.",
+      "tags": ["baking soda", "NaHCO3", "base", "properties"]
+    },
+    {
+      "id": "rag-vinegar",
+      "title": "Vinegar Properties",
+      "content": "Vinegar is ~5% acetic acid (CH₃COOH), pH ~2.5. It provides the H⁺ ions that react with bicarbonate. More vinegar = more CO₂ = bigger eruption.",
+      "tags": ["vinegar", "acetic acid", "acid", "properties"]
+    },
+    {
+      "id": "rag-co2",
+      "title": "CO₂ Gas Production",
+      "content": "CO₂ is produced when H⁺ reacts with HCO₃⁻ forming unstable H₂CO₃ that decomposes to H₂O + CO₂. About 30g of baking soda can produce ~8.8 liters of CO₂ at STP.",
+      "tags": ["CO2", "carbon dioxide", "gas", "eruption"]
+    },
+    {
+      "id": "rag-acid-base",
+      "title": "Acid-Base Chemistry",
+      "content": "Acid-base reactions involve proton (H⁺) transfer. Acids donate H⁺, bases accept H⁺. The volcano reaction is a neutralization producing a salt, water, and gas.",
+      "tags": ["acid", "base", "neutralization", "chemistry"]
+    },
+    {
+      "id": "rag-safety",
+      "title": "Safety Guidelines",
+      "content": "All materials are non-toxic and food-safe. The eruption is not hot. Food coloring can stain. Use a tray to catch overflow. Vinegar has a strong smell.",
+      "tags": ["safety", "precautions", "non-toxic"]
+    }
+  ],
+  "scientific_background": "This experiment demonstrates acid-base neutralization. Acetic acid (CH₃COOH) reacts with sodium bicarbonate (NaHCO₃) producing sodium acetate, water, and CO₂ gas. The CO₂ drives the eruption. Dish soap traps the gas into foam."
+}
